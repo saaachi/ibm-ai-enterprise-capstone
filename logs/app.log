@@ -1,0 +1,6 @@
+2026-01-06 21:24:24,589 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-06 21:24:24,589 INFO [33mPress CTRL+C to quit[0m
+2026-01-06 21:29:01,102 INFO Prediction request for country=all, latency=0.0
+2026-01-06 21:29:01,104 INFO 127.0.0.1 - - [06/Jan/2026 21:29:01] "GET /predict HTTP/1.1" 200 -
+2026-01-06 21:29:01,212 INFO 127.0.0.1 - - [06/Jan/2026 21:29:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
